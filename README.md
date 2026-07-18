@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Hey, I'm Raj
 
-<!--
-**Raj-arch-cmd/Raj-arch-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```kotlin
+class Developer {
+    val name = "Raj Singh"
+    val role = "Android Developer"
 
-Here are some ideas to get you started:
+    val languages = listOf(
+        "Kotlin",
+        "Java",
+        "C++"
+    )
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    val interests = listOf(
+        "Android",
+        "Firebase",
+        "Open Source",
+        "DSA"
+    )
+}
+```
+
+Currently building Android apps with Jetpack Compose.
