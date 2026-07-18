@@ -8,7 +8,7 @@ class Developer {
     val techStack = listOf(
         "C++", "Java", "Kotlin", "JavaScript",
         "Firebase", "MongoDB", "SQL",
-        "Jetpack Compose",
+        "Jetpack Compose"
     )
 
     val interests = listOf(
