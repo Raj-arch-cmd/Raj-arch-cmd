@@ -1,23 +1,22 @@
-# 👋 Hey, I'm Raj
+# Hi, I'm Raj 👋
 
-```kotlin
-class Developer {
-    val name = "Raj Singh"
-    val role = "Android Developer"
+Android Developer | Kotlin | Firebase
 
-    val languages = listOf(
-        "Kotlin",
-        "Java",
-        "C++"
-    )
+I enjoy building Android applications and solving DSA problems.
 
-    val interests = listOf(
-        "Android",
-        "Firebase",
-        "Open Source",
-        "DSA"
-    )
-}
-```
+## Tech Stack
 
-Currently building Android apps with Jetpack Compose.
+<p>
+<img src="https://skillicons.dev/icons?i=kotlin,java,cpp,firebase,git,github,androidstudio,mysql,vscode" />
+</p>
+
+## GitHub Stats
+
+<p>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Raj-arch-cmd&show_icons=true&theme=transparent&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raj-arch-cmd&layout=compact&theme=transparent&hide_border=true"/>
+</p>
+
+<p>
+<img src="https://streak-stats.demolab.com?user=Raj-arch-cmd&theme=transparent&hide_border=true"/>
+</p>
